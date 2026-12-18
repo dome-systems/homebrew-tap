@@ -5,21 +5,21 @@
 class Dome < Formula
   desc "CLI for governing AI agents with the Dome Platform"
   homepage "https://domesystems.ai"
-  version "1.19.1"
+  version "1.20.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dome-systems/releases/releases/download/v1.19.1/dome_1.19.1_darwin_amd64.tar.gz"
-      sha256 "066829c0c502c7bb30fad451eb601304d919f0e97d6b389bee326c35eeba6de8"
+      url "https://github.com/dome-systems/releases/releases/download/v1.20.0/dome_1.20.0_darwin_amd64.tar.gz"
+      sha256 "ec74db2562e70049f0eee4091315c97bb7c1d21773e111dc995b901648965e12"
 
       define_method(:install) do
         bin.install "dome"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dome-systems/releases/releases/download/v1.19.1/dome_1.19.1_darwin_arm64.tar.gz"
-      sha256 "1580e8bad650ea5db2d55141fbed231dba34cd5e185cde8c64e29d024f99160e"
+      url "https://github.com/dome-systems/releases/releases/download/v1.20.0/dome_1.20.0_darwin_arm64.tar.gz"
+      sha256 "22ea62c1d6c49081c8a13edc45bf36f6c0ec3012a050c575fbd529479740f2b5"
 
       define_method(:install) do
         bin.install "dome"
@@ -29,15 +29,15 @@ class Dome < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dome-systems/releases/releases/download/v1.19.1/dome_1.19.1_linux_amd64.tar.gz"
-      sha256 "8f4233bbc262c999d788d414bbbac1b337c17269f4bf4084f822a39fd75531cd"
+      url "https://github.com/dome-systems/releases/releases/download/v1.20.0/dome_1.20.0_linux_amd64.tar.gz"
+      sha256 "ef56e646d197ae689170a14508451e20359d6d49fae45320f0966e8e474d801c"
       define_method(:install) do
         bin.install "dome"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dome-systems/releases/releases/download/v1.19.1/dome_1.19.1_linux_arm64.tar.gz"
-      sha256 "2ce0cc95cf71eb44483f65470b6557109db9fea948c737ce274ed35905f463d7"
+      url "https://github.com/dome-systems/releases/releases/download/v1.20.0/dome_1.20.0_linux_arm64.tar.gz"
+      sha256 "ba428293bfc4a3c5152f3f66b09b6c4569dd7a2ee05b4e4fcbb93b02088eb6be"
       define_method(:install) do
         bin.install "dome"
       end
