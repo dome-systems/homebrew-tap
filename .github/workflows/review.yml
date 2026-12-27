@@ -70,7 +70,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
           EVENT_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          RELEASERS: mceravolo-ds leckert-dome gcookseyds
+          # dome-ci-release[bot]: the GitHub App prod-dome's automatic CLI release
+          # opens formula PRs as. The rest release by hand.
+          RELEASERS: dome-ci-release[bot] mceravolo-ds leckert-dome gcookseyds
           DISCLOSURE_TERMS: ${{ secrets.TAP_REVIEW_DISCLOSURE_TERMS }}
           ANTHROPIC_API_KEY: ${{ secrets.DOME_AGENTS_TAP_REVIEW_ANTHROPIC_KEY }}
         run: |
